@@ -45,7 +45,7 @@ You must modify the sharepoint web.config file to include your Okta tenant and A
 # Upgrading
 #### Using the SharePoint Management Shell
 ```
-Update-SPSolution -Identity assisted-password-reset.wsp -LiteralPath "D:\temp\okta-factor-management.wsp" -GACDeployment -FullTrustBinDeployment 
+Update-SPSolution -Identity okta-factor-management.wsp -LiteralPath "D:\temp\okta-factor-management.wsp" -GACDeployment -FullTrustBinDeployment 
 iisreset
 ```
 #### Using stsadm
