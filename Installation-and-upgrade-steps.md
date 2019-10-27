@@ -34,6 +34,11 @@ Download the latest package from the [releases](https://github.com/lithnet/resou
 
 When visiting the User Edit/View page, you should now have a link to the factor management page.
 
+### 5. Register Event Source
+Run the following command to register the event source
+```powershell
+New-EventLog -Source LithnetOktaFactorManagement -LogName Application
+```
 ### 6. Assign appropriate permissions in MIM Service
 The operator must be able to read the following attributes of the user they want to manage the factors for
 - ObjectSID
